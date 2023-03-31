@@ -1,0 +1,5 @@
+- We are still working on Open Library.
+- Development installation went well, only a few minor obstacles.
+- We are communicating with the project community through their slack and their weekly community meetings. 
+- We have communicated with a project maintainer and found an issue that we will be working on; in addition, we have been exploring the codebase and are all set up to start making contributions.
+- <talk about the feature>. We hope to complete the part of the feature that was assigned to us (and go above and beyond). 
